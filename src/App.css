@@ -1,0 +1,178 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif; 
+  color: white;
+}
+
+/* ROOT */
+.app {
+  position: relative;
+  z-index: 10;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 50px; 
+  padding: 30px;
+}
+
+/* TITLE */
+h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 34px;
+  margin: 0;
+  color: #00eaff;
+
+  text-shadow:
+    0 0 10px #00eaff,
+    0 0 20px #00eaff,
+    0 0 40px #0077ff;
+}
+
+/* GRID */
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 180px);
+  gap: 60px; 
+  justify-content: center;
+}
+
+/* CARD */
+.pokemon-card {
+  width: 180px;
+  height: 220px;
+
+  margin: 10px; 
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border-radius: 18px;
+  padding: 15px;
+
+  background: rgba(0, 255, 255, 0.05);
+  border: 1px solid rgba(0,255,255,0.3);
+
+ 
+  box-shadow:
+    0 0 8px rgba(0,255,255,0.3),
+    0 0 20px rgba(0,150,255,0.15),
+    inset 0 0 8px rgba(0,255,255,0.1);
+
+  transition: all 0.3s ease;
+}
+
+/* HOVER */
+.pokemon-card:hover {
+  transform: translateY(-6px);
+
+  background: rgba(0,255,255,0.1);
+
+  box-shadow:
+    0 0 20px #00eaff,
+    0 0 40px #00eaff,
+    0 0 60px #0077ff;
+}
+
+/* IMAGE */
+.pokemon-card img {
+  width: 80px;
+  height: 80px;
+  transition: 0.3s;
+}
+
+.pokemon-card:hover img {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 10px #00eaff);
+}
+
+/* TEXT */
+.pokemon-card p {
+  margin: 2px 0;
+  font-size: 13px;
+  color: #dffaff;
+}
+
+/* BUTTON */
+.pokemon-card button {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 15px;
+  border: none;
+
+  background: #00eaff;
+  color: #000;
+
+  cursor: pointer;
+  transition: 0.3s;
+
+  box-shadow: 0 0 10px #00eaff;
+}
+
+.pokemon-card button:hover {
+  transform: scale(1.1);
+  box-shadow:
+    0 0 20px #00eaff,
+    0 0 40px #00eaff;
+}
+
+/* TEAM SECTION */
+.team-section {
+  text-align: center;
+}
+
+/* TEAM TITLE */
+.team-section h2 {
+  color: #00eaff;
+  text-shadow: 0 0 10px #00eaff;
+}
+
+/* TEAM LIST */
+.team-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+}
+
+/* TEAM ROW */
+.team-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 10px 16px;
+  border-radius: 12px;
+
+  background: rgba(0,255,255,0.08);
+  border: 1px solid rgba(0,255,255,0.3);
+
+  box-shadow: 0 0 10px rgba(0,255,255,0.2);
+}
+
+/* TEAM BUTTON */
+.team-row button {
+  background: #111;
+  color: #00eaff;
+  border: 1px solid #00eaff;
+
+  border-radius: 8px;
+  padding: 4px 8px;
+
+  transition: 0.3s;
+}
+
+.team-row button:hover {
+  background: #00eaff;
+  color: #000;
+
+  box-shadow: 0 0 15px #00eaff;
+}
