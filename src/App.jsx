@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import AnimatedBackground from "./AnimatedBackground";
+import AnimatedBackground from "./Animatedbackground";
 import "./App.css";
 
 const pokemonList = [
